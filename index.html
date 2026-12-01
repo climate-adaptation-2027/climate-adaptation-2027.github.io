@@ -72,11 +72,10 @@
     p { margin: 0 0 .85rem; }
     p:last-child { margin-bottom: 0; }
     .prose { max-width: 53rem; }
-    .people-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem 1.8rem; list-style: none; margin: 0; padding: 0; }
+    .people-grid { display: grid; grid-template-columns: 1fr; gap: 1.4rem; list-style: none; margin: 0; padding: 0; }
     .people-grid li, .contact-grid > div { min-width: 0; }
     .person-name { display: block; font-size: 1.03rem; font-weight: 650; color: var(--ink); }
     .affiliation { display: block; margin-top: .2rem; font-size: .91rem; line-height: 1.5; color: var(--muted); }
-    .people-grid .affiliation { max-width: 25ch; }
     .speaker-group + .speaker-group { margin-top: 1.65rem; padding-top: 1.35rem; border-top: 1px solid var(--rule); }
     .speaker-group h3, .submission-content h3 { font-size: 1.05rem; font-weight: 650; margin-bottom: .85rem; }
     .topic-list { padding-left: 1.3rem; margin: .35rem 0 1.45rem; }
@@ -99,7 +98,6 @@
       .header-inner { flex-direction: column; align-items: flex-start; gap: .9rem; }
       nav { justify-content: flex-start; }
       .hero-inner { gap: 1.8rem; }
-      .people-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
     @media (max-width: 600px) {
       .shell { width: calc(100% - 2rem); }
